@@ -1,9 +1,6 @@
 ## 📂 Trending Repositories  
 🔹 [Linux-DevOpSha](https://github.com/devopsha/Linux-DevOpSha) • [GitMGitHub-DevOpSha](https://github.com/devopsha/GitMGitHub-DevOpSha)  
 
-## 🔥 Upcoming Repositories  
-⚡ **Docker-DevOpSha** • ⚡ **Terraform-DevOpSha** • ⚡ **Kubernetes-DevOpSha**  
-
 ## 🔗 Connect with Me  
 <p align="center">
   <a href="https://github.com/shardultiurwadkar">
