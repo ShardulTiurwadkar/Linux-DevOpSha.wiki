@@ -1,5 +1,3 @@
-# 🚀 DevOpSha  
-
 ## 📂 Trending Repositories  
 🔹 [Linux-DevOpSha](https://github.com/devopsha/Linux-DevOpSha) • [GitMGitHub-DevOpSha](https://github.com/devopsha/GitMGitHub-DevOpSha)  
 
